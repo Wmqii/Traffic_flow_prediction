@@ -1,0 +1,55 @@
+{
+  "taxi": {
+    "zone_field": "pickup_zone",
+    "segment_map": {
+      "Central": "SEG-1001",
+      "Harbor": "SEG-1002",
+      "Airport": "SEG-1003"
+    },
+    "grid_map": {
+      "Central": "GRID-A1",
+      "Harbor": "GRID-A2",
+      "Airport": "GRID-A3"
+    }
+  },
+  "metro": {
+    "zone_field": "station",
+    "segment_map": {
+      "North Station": "SEG-2001",
+      "Central Station": "SEG-2002",
+      "East Station": "SEG-2003"
+    },
+    "grid_map": {
+      "North Station": "GRID-B1",
+      "Central Station": "GRID-B2",
+      "East Station": "GRID-B3"
+    }
+  },
+  "weather": {
+    "zone_field": "station_id",
+    "segment_map": {
+      "ws-001": "SEG-3001",
+      "ws-002": "SEG-3002",
+      "ws-003": "SEG-3003"
+    },
+    "grid_map": {
+      "ws-001": "GRID-C1",
+      "ws-002": "GRID-C2",
+      "ws-003": "GRID-C3"
+    }
+  },
+  "event": {
+    "zone_field": "location",
+    "segment_map": {
+      "Riverfront": "SEG-4001",
+      "City Stadium": "SEG-4002",
+      "Central Square": "SEG-4003"
+    },
+    "grid_map": {
+      "Riverfront": "GRID-D1",
+      "City Stadium": "GRID-D2",
+      "Central Square": "GRID-D3"
+    }
+  }
+}
+

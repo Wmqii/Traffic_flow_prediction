@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-03-26T15:43:13.104418+00:00",
+  "input_dir": "D:\\\u5c0f\u684c\u9762\\\u4ea4\u901a\u62e5\u5835\\data-pipeline\\governance\\output\\clean",
+  "mapping_file": "D:\\\u5c0f\u684c\u9762\\\u4ea4\u901a\u62e5\u5835\\data-pipeline\\alignment\\config\\spatial_mapping.json",
+  "aligned_file": "D:\\\u5c0f\u684c\u9762\\\u4ea4\u901a\u62e5\u5835\\data-pipeline\\alignment\\output\\aligned\\aligned_records.csv",
+  "total_aligned_rows": 12,
+  "summary": [
+    {
+      "source": "event",
+      "input_rows": 3,
+      "aligned_rows": 3,
+      "unmapped_rows": 0
+    },
+    {
+      "source": "metro",
+      "input_rows": 3,
+      "aligned_rows": 3,
+      "unmapped_rows": 0
+    },
+    {
+      "source": "taxi",
+      "input_rows": 3,
+      "aligned_rows": 3,
+      "unmapped_rows": 0
+    },
+    {
+      "source": "weather",
+      "input_rows": 3,
+      "aligned_rows": 3,
+      "unmapped_rows": 0
+    }
+  ]
+}

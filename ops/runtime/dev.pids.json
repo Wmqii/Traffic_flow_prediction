@@ -1,0 +1,9 @@
+﻿{
+    "backend_pid":  27532,
+    "started_at":  "2026-04-03T00:19:26",
+    "log_dir":  "D:\\小桌面\\交通拥堵\\ops\\logs\\dev",
+    "frontend_pid":  14216,
+    "api_url":  "http://127.0.0.1:8000",
+    "frontend_url":  "http://127.0.0.1:5500",
+    "env":  "dev"
+}
